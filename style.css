@@ -1,0 +1,151 @@
+body{
+    margin:0;
+}
+
+.first-information{
+     background-color:#1F2937;
+     margin:0;
+     padding-top: 0;
+     padding-bottom: 100px;
+}
+
+.header-line{
+    display:flex;
+    justify-content:space-around;
+}
+
+.links{
+    display:flex;
+    gap:16px;
+    font-size:18px;
+}
+
+.logo{
+    display:flex;
+    font-size:24px;
+    color:#F9FAF8;
+    justify-content:center;
+}
+
+.second-line{
+    display:flex;
+    justify-content:space-around;
+    margin-top:30px;
+}
+
+.left-line{
+    display:flex;
+    flex-flow: column wrap;
+    width:fit-content;
+    justify-content: center;
+    align-items:baseline;
+}
+
+.right-line{
+    color:#F9FAF8;
+}
+
+.main-text{
+    display:flex;
+    font-size:48px;
+    color:#F9FAF8;
+    font-weight:900;
+    margin:3px;
+}
+
+.subtext{
+    color:#E5E7EB;
+    font-size:18px;
+    justify-content: center;
+}
+
+.button{
+    max-width: fit-content;
+    margin:3px;
+    color:#F9FAF8;
+    border-style:none;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+
+.second-information{
+     margin:0;
+     padding-top: 20px;
+     padding-bottom: 100px;
+}
+
+.title{
+    display: flex;
+    justify-content: center;
+}
+
+.content{
+    display:flex;
+    gap:15px;
+    justify-content: center;
+}
+
+.block{
+    display:block;
+    border: 5px solid #3882F6;
+    border-radius: 16px;
+    padding:30px;
+}
+
+.third-information{
+    display:flex;
+    justify-content: center;
+    background-color:#E5E7EB;
+    font-size:36px;
+    color:#1F2937;
+    font-weight :300px;
+    font-style:italic;
+    padding:100px;
+}
+
+
+.fourth-information{
+    display:flex;
+    padding:100px;
+    justify-content: center;
+}
+
+.container{
+    display:flex;
+    background-color: #3882F6;
+    padding:20px; 
+    padding-left: 200px;
+    padding-right: 200px;
+    gap: 200px;
+    border-radius:10px;
+    border: 5px solid #3882F6;
+}
+
+.text{
+    color:#F9FAF8;
+    font-size:18px;
+}
+
+.second-button{
+    max-width: fit-content;
+    margin:3px;
+    color:#F9FAF8;
+    border-radius: 8px;
+    padding: 5px;
+    padding-left: 35px;
+    padding-right: 35px;
+    border: 1px solid #F9FAF8;
+}
+a{
+    text-decoration: none;
+    color:#E5E7EB;
+}
+
+button{
+    background-color:#3882F6;
+}
+
+li{
+    list-style: none;
+}
